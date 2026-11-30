@@ -18,7 +18,7 @@ I explore the overlap between **quantum computing**, **machine learning**, and s
   <img src="assets/signal.svg" width="100%" alt="Public repository, project, star and archive counts from GitHub. See the full repository index below.">
 </picture>
 
-<sub>Public repository data last synced: 29 November 2026 at 23:06 UTC. <a href="https://github.com/sankalpjoe?tab=repositories">See the live repository list</a>.</sub>
+<sub>Public repository data last synced: 30 November 2026 at 04:11 UTC. <a href="https://github.com/sankalpjoe?tab=repositories">See the live repository list</a>.</sub>
 
 ## Selected work
 
@@ -80,13 +80,6 @@ From quantum experiments to tools you can use. Open a panel to explore its repos
 </picture>
 </a>
 
-<a href="https://github.com/sankalpjoe/Youtube-Summarizer">
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/project-Youtube-Summarizer-mobile.svg">
-  <img src="assets/project-Youtube-Summarizer.svg" width="100%" alt="Less watching. More signal. — BART summaries, topic extraction and sentiment charts, together in a Streamlit interface.">
-</picture>
-</a>
-
 ## More public repositories
 
 These panels follow the public repository list automatically. Empty and archived repositories are labelled.
@@ -131,9 +124,8 @@ Every public repository is listed here, including archived work and repositories
 | <a href="https://github.com/sankalpjoe/QCBM-Options-Pricing">QCBM-Options-Pricing</a> | Synthetic financial data research; options-pricing extension described as future work. | Public |
 | <a href="https://github.com/sankalpjoe/Quantum-Learning">Quantum-Learning</a> | Quantum research code and notebooks exploring option pricing, risk modelling, portfolio optimization and machine learning. | Public |
 | <a href="https://github.com/sankalpjoe/sankalpjoe">sankalpjoe</a> | This profile, its original artwork and the public-data refresh workflow. | Profile |
-| <a href="https://github.com/sankalpjoe/Youtube-Summarizer">Youtube-Summarizer</a> | BART summaries, topic extraction and sentiment charts, together in a Streamlit interface. | Public |
 
-<sub>Public GitHub snapshot: 29 November 2026 at 23:06 UTC. [View source data](data/public-repos.json) · [Refresh workflow](https://github.com/sankalpjoe/sankalpjoe/actions/workflows/refresh-profile.yml). Project illustrations are conceptual; counts and language shares come from GitHub.</sub>
+<sub>Public GitHub snapshot: 30 November 2026 at 04:11 UTC. [View source data](data/public-repos.json) · [Refresh workflow](https://github.com/sankalpjoe/sankalpjoe/actions/workflows/refresh-profile.yml). Project illustrations are conceptual; counts and language shares come from GitHub.</sub>
 
 <a href="https://github.com/sankalpjoe">
 <picture>
