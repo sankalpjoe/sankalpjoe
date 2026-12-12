@@ -18,7 +18,7 @@ I explore the overlap between **quantum computing**, **machine learning**, and s
   <img src="assets/signal.svg" width="100%" alt="Public repository, project, star and archive counts from GitHub. See the full repository index below.">
 </picture>
 
-<sub>Public repository data last synced: 11 December 2026 at 18:04 UTC. <a href="https://github.com/sankalpjoe?tab=repositories">See the live repository list</a>.</sub>
+<sub>Public repository data last synced: 12 December 2026 at 09:28 UTC. <a href="https://github.com/sankalpjoe?tab=repositories">See the live repository list</a>.</sub>
 
 ## Selected work
 
@@ -125,7 +125,7 @@ Every public repository is listed here, including archived work and repositories
 | <a href="https://github.com/sankalpjoe/Quantum-Learning">Quantum-Learning</a> | Quantum research code and notebooks exploring option pricing, risk modelling, portfolio optimization and machine learning. | Public |
 | <a href="https://github.com/sankalpjoe/sankalpjoe">sankalpjoe</a> | This profile, its original artwork and the public-data refresh workflow. | Profile |
 
-<sub>Public GitHub snapshot: 11 December 2026 at 18:04 UTC. [View source data](data/public-repos.json) · [Refresh workflow](https://github.com/sankalpjoe/sankalpjoe/actions/workflows/refresh-profile.yml). Project illustrations are conceptual; counts and language shares come from GitHub.</sub>
+<sub>Public GitHub snapshot: 12 December 2026 at 09:28 UTC. [View source data](data/public-repos.json) · [Refresh workflow](https://github.com/sankalpjoe/sankalpjoe/actions/workflows/refresh-profile.yml). Project illustrations are conceptual; counts and language shares come from GitHub.</sub>
 
 <a href="https://github.com/sankalpjoe">
 <picture>
